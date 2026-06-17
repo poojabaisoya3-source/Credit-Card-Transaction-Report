@@ -1,0 +1,711 @@
+{
+  "compatibilityLevel": 1550,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBIDesktopVersion",
+        "value": "2.128.1380.0 (24.04)"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"credit_card\",\"customer\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Language": "en-US",
+            "Version": "1.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "AutoDetected_0c924a92-0d8a-4ef2-873b-98dc131c8e76",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "Client_Num",
+        "fromTable": "customer",
+        "toColumn": "Client_Num",
+        "toTable": "credit_card"
+      }
+    ],
+    "sourceQueryCulture": "en-IN",
+    "tables": [
+      {
+        "name": "credit_card",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Client_Num",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "af3df716-8e36-4d46-8e23-fd7b16f638c3",
+            "sourceColumn": "Client_Num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Card_Category",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "06e82460-11b9-4296-9f84-1fd2050b2def",
+            "sourceColumn": "Card_Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Annual_Fees",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "323a2c35-6713-4e1e-a1a9-6596d43b638b",
+            "sourceColumn": "Annual_Fees",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Activation_30_Days",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "c9a3ea5f-1c2b-45b1-b560-8edfbcc65839",
+            "sourceColumn": "Activation_30_Days",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Customer_Acq_Cost",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "9040ef23-7722-4e00-88c8-b5da954e89a4",
+            "sourceColumn": "Customer_Acq_Cost",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Week_Start_Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "5b139a6a-8bbb-442d-9ed9-ed4c4cffb4d1",
+            "sourceColumn": "Week_Start_Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Week_Num",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "9a9374ed-8dd9-4a65-9118-1b8a4be774c2",
+            "sourceColumn": "Week_Num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Qtr",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "4ac7bbc7-d546-4208-83ce-3a84878a41ff",
+            "sourceColumn": "Qtr",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "current_year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "cf410a77-d636-4be1-9407-9f79798f9dd3",
+            "sourceColumn": "current_year",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Credit_Limit",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "c313a8f0-7fcc-4b18-af99-0737d6ed3620",
+            "sourceColumn": "Credit_Limit",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Total_Revolving_Bal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e106a87f-f902-4703-95fc-c5f50521285e",
+            "sourceColumn": "Total_Revolving_Bal",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Total_Trans_Amt",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "bd298e04-9ff5-4035-a379-6befb879cb23",
+            "sourceColumn": "Total_Trans_Amt",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Total_Trans_Vol",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "f385ca96-8d31-41dd-8d11-a98b70b756c2",
+            "sourceColumn": "Total_Trans_Vol",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Avg_Utilization_Ratio",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "0d42dd22-9b5c-4e21-a658-3afb1ecb88ac",
+            "sourceColumn": "Avg_Utilization_Ratio",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Use Chip",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "32c84ec0-d6b8-4026-8360-0801c2a1c0fb",
+            "sourceColumn": "Use Chip",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Exp Type",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3f8527d3-8494-4e51-8e71-f4949a13d988",
+            "sourceColumn": "Exp Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Interest_Earned",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "3b53f1cb-6d6a-4cc4-8beb-5369f58a5518",
+            "sourceColumn": "Interest_Earned",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Delinquent_Acc",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "10e5b826-eb63-4ba1-b8dc-0d91fe89c485",
+            "sourceColumn": "Delinquent_Acc",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Revenue",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "expression": "'credit_card'[Annual_Fees] + 'credit_card'[Total_Trans_Amt] + 'credit_card'[Interest_Earned]",
+            "isDataTypeInferred": true,
+            "lineageTag": "6962dfa5-8f0b-401f-a4f9-2cb600700a6b",
+            "summarizeBy": "sum",
+            "type": "calculated"
+          },
+          {
+            "name": "Week_num2",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "expression": "WEEKNUM('credit_card'[Week_Start_Date])",
+            "formatString": "0",
+            "isDataTypeInferred": true,
+            "lineageTag": "afc07fd5-1344-419b-a975-aeef14ce142a",
+            "summarizeBy": "sum",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "9d2ee34d-a1b6-41e4-b25e-1731cc0331ff",
+        "measures": [
+          {
+            "name": "Current_week_Revenue",
+            "annotations": [
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isDecimal\":true}"
+              }
+            ],
+            "expression": [
+              "CALCULATE(",
+              "    SUM(credit_card[Revenue]),",
+              "    FILTER(",
+              "        ALL('credit_card'),",
+              "        credit_card[Week_num2] = MAX(credit_card[Week_num2])))"
+            ],
+            "formatString": "0",
+            "lineageTag": "5e044054-5aad-40fe-a81b-ae08d03cb048"
+          },
+          {
+            "name": "Previous_week_Revenue",
+            "annotations": [
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isDecimal\":true}"
+              }
+            ],
+            "expression": [
+              "CALCULATE(",
+              "    SUM(credit_card[Revenue]),",
+              "    FILTER(",
+              "        ALL('credit_card'),",
+              "        credit_card[Week_num2] = MAX(credit_card[Week_num2])-1))"
+            ],
+            "formatString": "0",
+            "lineageTag": "59d1f2f6-f8cc-4423-aa20-1eafa3ea59db"
+          },
+          {
+            "name": "wow_revenure",
+            "expression": "DIVIDE(([Current_week_Revenue] - [Previous_week_Revenue]),[Previous_week_Revenue])",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "831ce532-726c-41bc-a25f-2619280a37ab"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "credit_card",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\LENOVO\\Downloads\\credit_card.csv\"),[Delimiter=\",\", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"Client_Num\", Int64.Type}, {\"Card_Category\", type text}, {\"Annual_Fees\", Int64.Type}, {\"Activation_30_Days\", Int64.Type}, {\"Customer_Acq_Cost\", Int64.Type}, {\"Week_Start_Date\", type date}, {\"Week_Num\", type text}, {\"Qtr\", type text}, {\"current_year\", Int64.Type}, {\"Credit_Limit\", type number}, {\"Total_Revolving_Bal\", Int64.Type}, {\"Total_Trans_Amt\", Int64.Type}, {\"Total_Trans_Vol\", Int64.Type}, {\"Avg_Utilization_Ratio\", type number}, {\"Use Chip\", type text}, {\"Exp Type\", type text}, {\"Interest_Earned\", type number}, {\"Delinquent_Acc\", Int64.Type}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "customer",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Client_Num",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b526df7a-f3c7-43f6-8f49-756978a85991",
+            "sourceColumn": "Client_Num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Customer_Age",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "a09f1854-32e2-478e-9769-37b3dadac6c0",
+            "sourceColumn": "Customer_Age",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Gender",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ef344183-50bb-40bd-a84c-263d37747e22",
+            "sourceColumn": "Gender",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Dependent_Count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "efcf815a-6934-4ce7-a153-c14063d372ab",
+            "sourceColumn": "Dependent_Count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Education_Level",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1bf5245d-a927-4abf-86f1-25bfb64d1387",
+            "sourceColumn": "Education_Level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Marital_Status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3a082831-4a65-4d6d-ac9f-8da400a74faa",
+            "sourceColumn": "Marital_Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state_cd",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "47220bb5-2118-4430-a6aa-f603aa4b20be",
+            "sourceColumn": "state_cd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Zipcode",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "b3224ca2-50c3-4226-86a6-0974de9c1b53",
+            "sourceColumn": "Zipcode",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Car_Owner",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "2b88fc3a-2dc6-467d-a96e-6a8a011bc37c",
+            "sourceColumn": "Car_Owner",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "House_Owner",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3a730348-fe58-43ed-98da-edab31c929b7",
+            "sourceColumn": "House_Owner",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Personal_loan",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "49249970-a91b-474a-bc48-cce3c6cfb47d",
+            "sourceColumn": "Personal_loan",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "contact",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "6cddaaa9-a59b-40d9-92a6-195560f5fc1c",
+            "sourceColumn": "contact",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Customer_Job",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3ca74bf2-d486-46a5-a62d-a109d1687c15",
+            "sourceColumn": "Customer_Job",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Income",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "1f9a8642-cbc9-476b-b5d6-aa18b7be9eca",
+            "sourceColumn": "Income",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Cust_Satisfaction_Score",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "63110e88-d3d5-4f00-b358-74edc6901b30",
+            "sourceColumn": "Cust_Satisfaction_Score",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AgeGroup",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "expression": [
+              "SWITCH(",
+              "    TRUE(),",
+              "    'customer' [customer_age] <30, \"20-30\",",
+              "    'customer' [customer_age] >=30 && 'customer' [customer_age] <40, \"30-40\",",
+              "    'customer' [customer_age] >=40 && 'customer' [customer_age] <50, \"40-50\",",
+              "    'customer' [customer_age] >=50 && 'customer' [customer_age] <60, \"50-60\",",
+              "    'customer' [customer_age] <=60, \"60+\",",
+              "    \"unknown\"",
+              "    )",
+              ""
+            ],
+            "isDataTypeInferred": true,
+            "lineageTag": "5a94db31-57db-4db6-9933-7ad9c3d464c4",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "IncomeGroup",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "expression": [
+              "SWITCH(",
+              "    TRUE(),",
+              "    'customer' [income] < 35000, \"Low\",",
+              "    'customer'[income] >= 35000 && 'customer' [income] < 70000, \"Med\",",
+              "     'customer'[income] >=70000, \"High\",",
+              "     \"unknown\"",
+              ")",
+              ""
+            ],
+            "isDataTypeInferred": true,
+            "lineageTag": "addc3013-19a2-4d48-a61b-1b7f0f8d977e",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "lineageTag": "164841bb-9cd4-4bb3-ba1a-03ffeffb427a",
+        "partitions": [
+          {
+            "name": "customer",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\LENOVO\\Downloads\\customer.csv\"),[Delimiter=\",\", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"Client_Num\", Int64.Type}, {\"Customer_Age\", Int64.Type}, {\"Gender\", type text}, {\"Dependent_Count\", Int64.Type}, {\"Education_Level\", type text}, {\"Marital_Status\", type text}, {\"state_cd\", type text}, {\"Zipcode\", Int64.Type}, {\"Car_Owner\", type text}, {\"House_Owner\", type text}, {\"Personal_loan\", type text}, {\"contact\", type text}, {\"Customer_Job\", type text}, {\"Income\", Int64.Type}, {\"Cust_Satisfaction_Score\", Int64.Type}})",
+                "in",
+                "    #\"Changed Type\""
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
